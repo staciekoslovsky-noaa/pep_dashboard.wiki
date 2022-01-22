@@ -10,6 +10,7 @@ A few things to help you get started:
 * Use the links on the right to navigate to different sections of the documentation. 
 * Please use the "Issues" page for ideas or suggestions of things that would be useful within the database.
 * If there's a catastrophic issue, please email or chat Stacie!
+* I recommend adding a "data sharing" milestone activity to appropriate projects to ensure we're meeting PARR requirements and achieving an open data approach within the program.
 
 Terms:
 * **Activity Plan**: These are research plans designed and maintained to meet the AFSC planning, prioritization, and budgeting process. The title and area of focus for “core and constant” plans are not likely to change. More ephemeral activity plans may exist to accommodate external funds or special initiative funds that come to PEP.
