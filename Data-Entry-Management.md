@@ -1,7 +1,7 @@
 Self-service data entry and management:
 * Only work off of forms and queries that are available from the main page of the dashboard. If you find you cannot do something you need to in the database from one of these forms or queries, please let Stacie know.
 * All forms have instructions for how to enter information or use the page. If you need further information (and it's not listed in the instructions here), please let Stacie know.
-* Create new projects: from the Components page, enter a new record in the “Associated Projects” section. 
+* Create new projects: from the Components page, enter a new record in the “Associated Projects” section. A few things to remember:
 > * All projects require a Performance Plan Element to be entered. This information is used for assigning Project Lead roles to the appropriate element.
 > * All projects require a Project Lead. Assign to "(External)" if the project is lead outside our program.
 > * If there is only one person on a project (and the lead is not external), start with the Project Lead role, and only add other roles if they require substantially different time estimates, data ranges, or representation in the performance plan.
